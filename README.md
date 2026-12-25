@@ -15,7 +15,13 @@
 
 ## Установка
 
-Перейти в директорию проекта и написать в консоль:
+Скопировать директорию из GitHub:  
+
+```bash
+git clone https://github.com/AfoNiaXd/lab_04
+```
+
+Напичать в консоль:
 
 ```bash
 python3 -m venv .venv
