@@ -1,9 +1,9 @@
 def validate_fibonacci(n: int) -> None:
     if type(n) is not int:
-        raise TypeError("Argument must be an integer")
+        raise TypeError("Аргумент должен быть числом")
 
     if n < 0:
-        raise ValueError("Argument cannot be negative")
+        raise ValueError("Аргумент не должен быть отрицательным")
 
 
 def fibonacci_iterative(n: int) -> int:

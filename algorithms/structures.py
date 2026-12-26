@@ -16,13 +16,13 @@ class PriorityQueue:
 
     def pop(self):
         if not self:
-            raise IndexError("Pop from empty priority queue")
+            raise IndexError("Извлечение из пустой очереди")
 
         return self._items.pop(self._find_min())[1]
 
     def peek(self):
         if not self:
-            raise IndexError("Peek from empty priority queue")
+            raise IndexError("Просмотр элемента пустой очереди")
 
         return self._items[self._find_min()][1]
 
